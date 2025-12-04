@@ -1,0 +1,21 @@
+syntax            = "proto3";
+
+package api.plugin.msg.v1;
+
+option go_package = "pp/api/plugin/api/msg/v1;v1";
+
+service Greeter {
+    rpc Greet(GreetRequest) returns (GreetResponse);
+}
+
+message GreetName {
+    string name = 1; // nihao
+}
+
+message GreetRequest {
+    string name = 1;
+}
+
+message GreetResponse {
+    string greeting = 1;
+}
